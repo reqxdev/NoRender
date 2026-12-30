@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "render.Mixins",
+	"compatibilityLevel": "JAVA_25",
+	"client": ["RenderSectionManagerMixin"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
